@@ -468,6 +468,6 @@ outstream.close();
 
 ### おわりに
 
-不明な点・誤記などあれば [@andanteyk]("https://twitter.com/andanteyk/") まで。  
+不明な点・誤記などあれば [@andanteyk](https://twitter.com/andanteyk/) まで。  
 
 
