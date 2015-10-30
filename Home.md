@@ -36,7 +36,7 @@
 
 *このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
 
-[ver. 1.6.5.2 (2015/10/27)](http://bit.ly/1MoMEsf)  
+[ver. 1.6.6 (2015/10/31)](http://bit.ly/1M5pxkd)  
 
 更新内容・履歴は[こちら](ChangeLog)で確認できます。  
 
