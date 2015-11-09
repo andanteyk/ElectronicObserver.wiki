@@ -13,7 +13,7 @@
 ### ドロップ記録
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/DropRecordView.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/DropRecordViewer.png)
 
 ドロップの記録を確認します。  
 艦娘・アイテムのドロップに対応しています。  
@@ -24,13 +24,13 @@
 ### 開発記録
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/DevelopmentRecordView.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/DevelopmentRecordViewer.png)
 
 装備開発の記録を確認します。
 
 ### 建造記録
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/ConstructionRecordView.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/ConstructionRecordViewer.png)
 
 艦船建造の記録を確認します。
 
