@@ -16,6 +16,7 @@
 * 機能
     * [設定](Config)
     * [レコード](Record)
+    * [記録表示](RecordViewer)
     * [通知](Notification)
 * その他
     * [インストール](Install)
