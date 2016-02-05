@@ -37,9 +37,9 @@
 
 *このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
 
-[ver. 2.1.3 (2016/01/31)](http://bit.ly/1Skke4K)  
+[ver. 2.1.3.1 (2016/02/04)](http://bit.ly/1PjpmQF)  
 
-更新内容・履歴は[こちら](ChangeLog)で確認できます。  
+[更新内容・履歴はこちらで確認できます。](ChangeLog)  
 
 ### インストール・初期設定
 ---
