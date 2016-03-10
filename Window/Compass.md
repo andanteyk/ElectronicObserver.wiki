@@ -4,7 +4,6 @@
 出撃中の海域の情報を表示します。
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Compass.png)
-
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Compass2.png)
 
 出撃時は、

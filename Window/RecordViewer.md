@@ -38,7 +38,7 @@
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/ConstructionRecordViewer.png)
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/ConstructionRecordViewer.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/ConstructionRecordViewer_Stat.png)
 
 艦船建造の記録を確認します。  
 
