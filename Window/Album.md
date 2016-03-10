@@ -1,19 +1,22 @@
 ## 図鑑
 ---
 
-各種パラメータの確認をすることができます。
+艦船や装備の各種パラメータを確認することができます。
 
 ### 艦船図鑑
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/albumship.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Album_ShipFriend.png)
 
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Album_ShipEnemy.png)
 
 * 左側の艦船一覧をクリックすると該当艦が開けます。
 * 対潜・回避・索敵・初期装備は、実際に入手・遭遇するまで不明です。これらのパラメータは計算で推測して求めているため、アバウトな値になることがあります。
 * パラメータの数値ボックスはレベルを表しており、該当レベル時の対潜・回避・索敵を表示します。
+* 敵艦表示時は一部の項目が変更され、「装備込みのパラメータ」「制空戦力」「昼戦・夜戦攻撃種別」などが表示されます。
 * 装備を右クリックすると、該当する装備の図鑑を開くことができます。
-* 改装前/改装後の艦名部をクリックすると該当艦のページに移動します。
+* 改装前/改装後の艦名部をクリックすると該当艦のページに移動します。右クリックすると別のウィンドウで開きます。
+* 艦娘の自己紹介文をクリックすると、ドロップ時の文章と交互に切り替わります。
 * メニューから全艦のパラメータをCSVファイルに出力することができます。  
 データ用と閲覧用の二種類があり内容が異なります、用途に合わせてお使いください。
 * **一部のデータは受信できなくなってしまったため正しく表示されないことがあります。**  
@@ -22,7 +25,7 @@
 ### 装備図鑑
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/albumequipment.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Album_Equipment.png)
 
 * 左側の装備一覧をクリックすると該当装備が開けます。
 * [通信データを保存する](Config)設定が有効なとき、装備画像を表示できます。  

@@ -1,7 +1,7 @@
 ## 工廠ウィンドウ
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/arsenal.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Arsenal.png)
 
 建造中の艦名と残り時間を確認できます。  
 右クリックすると設定が開きます。  

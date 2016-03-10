@@ -6,7 +6,7 @@
 
 このプログラムの動作には、以下の環境が必須です。
 
-* Windows 7 以降のOS (Windows 10で動作確認しています)
+* Windows 7 以降のOS (Windows 10 64bitで動作確認しています)
 * [.NET Framework 4.5](http://www.microsoft.com/ja-jp/download/details.aspx?id=30653)
 * インターネット環境
 

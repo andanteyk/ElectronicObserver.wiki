@@ -1,9 +1,9 @@
 ## 情報ウィンドウ
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/information.png)
-
 状況に応じて各種情報が表示されます。
+
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Information.png)
 
 |状況|表示内容|
 |:--|:--|

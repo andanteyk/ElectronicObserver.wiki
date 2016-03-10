@@ -1,9 +1,11 @@
 ## 司令部ウィンドウ
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/headquarters.png)
-
 現在の資源や司令部状況を確認できます。
+
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Headquarters.png)
+
+以下の項目が表示されます。
 
 * 提督名・階級・コメント
 * 艦隊司令部Lv./次のレベルまで(Lv上限の場合は累積経験値)
