@@ -38,7 +38,7 @@
 
 *このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
 
-[ver. 2.1.8 (2016/04/01)](http://bit.ly/1q9pbBO)  
+[ver. 2.2.0 (2016/05/01)](http://bit.ly/23gODRW)  
 
 [更新内容・履歴はこちらで確認できます。](ChangeLog)  
 
