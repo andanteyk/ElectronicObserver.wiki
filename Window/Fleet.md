@@ -58,7 +58,7 @@ Commandant Teste改/95	5inch連装砲 Mk.28 mod.2x2/14号対空電探/OTO 152mm�
 現在の編成を画像として出力します。  
 詳細は[こちら](FleetImageGenerator)を参照してください。  
 
-*サンプル画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/FleetImage_Banner.png)
 
 
 ---
