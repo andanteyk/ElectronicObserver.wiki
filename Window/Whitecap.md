@@ -1,12 +1,11 @@
-## 癒し処「白波」
----
+# 癒し処「白波」
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Whitecap.png)
 
 いわゆるイースターエッグです。  
 ライフゲームを鑑賞することができます。
 
-### 操作
+## 操作
 
 |操作|効果|
 |:--|:--|
@@ -22,12 +21,18 @@
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Whitecap3.png)
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Whitecap4.png)
 
-### 設定
+## 設定
 
 設定ファイルのなかにひっそりと存在します。  
 本ツール上で設定を行うことはできません。設定ファイルを直接書き換えてください。  
 内容は変数名から類推してください。  
 
-### どこにあるの？
+## どこにあるの？
 
 *秘密です。*
+
+
+
+---
+
+*Updated: Version 2.6.2*

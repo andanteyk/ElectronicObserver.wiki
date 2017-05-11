@@ -1,5 +1,4 @@
-## レコード記録表示
----
+# レコード記録表示
 
 [レコード](Record) に記録した情報を集計・表示します。  
 全て[メインウィンドウ](Main)の「ツール」メニューから表示できます。  
@@ -10,8 +9,7 @@
 * チェックすれば「艦娘別ドロップ回数」や「レシピ別開発アイテム一覧」などを表示
 * しなければ「いつドロップしたか」「掘りに何回かかったか」などを表示
 
-### ドロップ記録
----
+## ドロップ記録
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/DropRecordViewer.png)
 
@@ -24,8 +22,7 @@
 「ボス」のチェックは、中間状態(チェックでも空でもないもの)だと通常戦闘・ボス戦闘どちらも抽出します。
 
 
-### 開発記録
----
+## 開発記録
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/DevelopmentRecordViewer.png)
 
@@ -34,7 +31,7 @@
 装備開発の記録を確認します。  
 秘書艦やレシピ等からでも絞り込めます。
 
-### 建造記録
+## 建造記録
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/ConstructionRecordViewer.png)
 
@@ -43,3 +40,7 @@
 艦船建造の記録を確認します。  
 
 
+
+---
+
+*Updated: Version 2.6.2*
