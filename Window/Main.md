@@ -88,6 +88,10 @@
 [対空砲火詳細](AntiAirFire) ダイアログを開きます。  
 現在の編成の対空砲火の強さ、敵撃墜数シミュレーションを行うことができます。  
 
+### 編成画像出力
+[編成画像出力](FleetImageGenerator)ダイアログを開きます。  
+現在の編成を画像として出力できます。  
+
 
 ***
 
@@ -181,4 +185,4 @@ s/api_get_member/mapinfo
 
 ---
 
-*Updated: Version 2.6.2*
+*Updated: Version 2.7.0*
