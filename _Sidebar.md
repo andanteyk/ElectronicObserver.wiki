@@ -25,4 +25,5 @@
     * [インストール](Install)
     * [更新履歴](ChangeLog)
     * [FAQ](FAQ)
+    * [開発情報](ForDev)
     * [その他](Other)

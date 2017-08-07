@@ -37,7 +37,7 @@
 * [.NET Framework 4.5](http://www.microsoft.com/ja-jp/download/details.aspx?id=30653)
 * インターネット環境
 * Windows Media Player
-	* [通知音](Notification)や[BGMプレイヤー](Config#BGM)での再生に利用しています。なくても他の機能は利用できますが、再生はできなくなります。
+	* [通知音](Notification)や[BGMプレイヤー](Config#bgm)での再生に利用しています。なくても他の機能は利用できますが、再生はできなくなります。
 
 
 ## インストール
