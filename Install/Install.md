@@ -36,6 +36,8 @@
 * Windows 7 以降のOS (Windows 10 64bitで動作確認しています)
 * [.NET Framework 4.5](http://www.microsoft.com/ja-jp/download/details.aspx?id=30653)
 * インターネット環境
+* Flash Player
+	* Internet Explorer で使用可能な状態にしておく必要があります。
 * Windows Media Player
 	* [通知音](Notification)や[BGMプレイヤー](Config#bgm)での再生に利用しています。なくても他の機能は利用できますが、再生はできなくなります。
 
