@@ -4,7 +4,7 @@
 
 ## 開発に必要なソフトウェア
 
-* Visual Studio (Express 2013 以降)
+* Visual Studio 2017
 * git
 
 ## ビルド・実行方法
