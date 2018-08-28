@@ -36,11 +36,9 @@
 
 ## ダウンロード
 
-*このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
+[リリースページ](https://github.com/andanteyk/ElectronicObserver/releases) もしくは [配布ブログ](http://electronicobserver.blog.fc2.com/) を参照してください。
 
-[ver. 3.1.2 (2018/05/19)](http://bit.ly/2rVaWmJ)  
-
-[更新内容・履歴はこちらで確認できます。](ChangeLog)  
+[更新内容・履歴はこちらで確認できます。](https://github.com/andanteyk/ElectronicObserver/wiki/ChangeLog)  
 
 ## インストール・初期設定
 
