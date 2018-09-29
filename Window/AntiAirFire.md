@@ -2,7 +2,8 @@
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/AntiAirFire.png)
 
-現在編成している艦隊の対空砲火の強さ、撃墜シミュレーションを確認できます。
+現在編成している艦隊の対空砲火の強さ、撃墜シミュレーションを確認できます。  
+[メイン画面](Main)メニューの「ツール」から、または[艦隊](Fleet)の艦隊名右クリックメニューから開けます。
 
 
 ### 艦隊
@@ -30,4 +31,4 @@
 
 ---
 
-*Updated: Version 2.6.2*
+*Updated: Version 4.0.2*

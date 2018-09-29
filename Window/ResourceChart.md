@@ -43,4 +43,4 @@ ver. 2.1.6 現在、「資源（燃料、弾薬など）」「資材（高速修
 
 ---
 
-*Updated: Version 2.6.2*
+*Updated: Version 4.0.2*

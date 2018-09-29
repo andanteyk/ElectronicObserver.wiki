@@ -44,4 +44,4 @@
 
 ---
 
-*Updated: Version 2.6.2*
+*Updated: Version 4.0.2*

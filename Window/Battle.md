@@ -57,4 +57,4 @@ MVP予測機能も搭載しており、MVP艦は背景が黄色になります�
 
 ---
 
-*Updated: Version 2.6.2*
+*Updated: Version 4.0.2*
