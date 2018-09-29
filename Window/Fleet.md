@@ -83,7 +83,7 @@ Richelieu改/129	38cm四連装砲改x2, 零式水上観測機+8 >>, 一式徹甲
 
 
 
-## 全艦隊ウィンドウ
+## 艦隊一覧ウィンドウ
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/Fleet_Overview.png)
 
