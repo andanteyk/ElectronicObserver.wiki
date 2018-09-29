@@ -16,6 +16,8 @@
     * [ウィンドウキャプチャ](WindowCapture)
     * [図鑑](Album)
     * [対空砲火詳細](AntiAirFire)
+    * [基地航空隊編成](BaseAirCorpsSimulator)
+    * [必要経験値計算](ExpChecker)
 * 機能
     * [設定](Config)
     * [レコード](Record)

@@ -10,9 +10,11 @@
 ## ビルド・実行方法
 
 1. `git clone`
-2. `git submodule init`
-3. `git submodule update`
-4. 「全てリビルド」して実行
+1. `git submodule init`
+1. `git submodule update`
+1. VS で開く
+1. プロジェクト → NuGet パッケージの管理を開いて、パッケージを復元
+1. 「全てリビルド」して実行
 
 ## デバッグ
 
@@ -23,7 +25,7 @@
 **必須の設定**としては以下が挙げられます。
 
 * ☑ デバッグ→デバッグメニューを有効にする
-* ☑ 通信→通信内容を保存する、Request, Response, SWF, Other
+* ☑ 通信→通信内容を保存する、Request, Response, Other
 
 他に有効な機能としては以下が挙げられます。
 
@@ -56,7 +58,7 @@ Enter を押しっぱなしにすると順番に実行し続けます。
 API データを保存しているフォルダに、以下の内容のテキストファイルを作成します。  
 
 ```
-s/api_start2
+s/api_start2/getData
 s/api_get_member/require_info
 s/api_get_member/slot_item
 s/api_port/port
