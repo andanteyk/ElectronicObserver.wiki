@@ -38,8 +38,8 @@
 * Windows 7 以降のOS
 * [.NET Framework 4.5.2](https://www.microsoft.com/ja-JP/download/details.aspx?id=42643) 以上のインストール
 	* 後方互換性があるため、 4.7 などが導入されている場合でも動作可能です。
-* [Microsoft Visual C++ 2015 再頒布可能パッケージ](https://www.microsoft.com/ja-jp/download/details.aspx?id=53587) のインストール
-	* 2017 でも動作します。
+* [Microsoft Visual C++ 2015 再頒布可能パッケージ](https://support.microsoft.com/ja-jp/help/2977003/the-latest-supported-visual-c-downloads) のインストール
+	* 上のほうの `vc_redist.x86.exe` または `vc_redist.x64.exe` をご参照ください。
 * インターネット環境
 * 艦これが十分に動作するスペックのメモリ・ストレージ・CPU その他
 * Windows Media Player
